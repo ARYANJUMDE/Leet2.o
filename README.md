@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3904-smallest-stable-index-ii) |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/ARYANJUMDE/Leet2.o/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2540-minimum-common-value](https://github.com/ARYANJUMDE/Leet2.o/tree/master/2540-minimum-common-value) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ARYANJUMDE/Leet2.o/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3477-fruits-into-baskets-ii](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3477-fruits-into-baskets-ii) |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/ARYANJUMDE/Leet2.o/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Sorting
 |  |
 | ------- |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2784-check-if-array-is-good](https://github.com/ARYANJUMDE/Leet2.o/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/ARYANJUMDE/Leet2.o/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/ARYANJUMDE/Leet2.o/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Matrix
 |  |
 | ------- |
@@ -463,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/ARYANJUMDE/Leet2.o/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/ARYANJUMDE/Leet2.o/tree/master/3566-partition-array-into-two-equal-product-subsets) |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/ARYANJUMDE/Leet2.o/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Number Theory
 |  |
 | ------- |
