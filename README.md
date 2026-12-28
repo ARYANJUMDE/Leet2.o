@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0274-h-index) |
+| [0283-move-zeroes](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0303-range-sum-query-immutable) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0406-queue-reconstruction-by-height](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0406-queue-reconstruction-by-height) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0541-reverse-string-ii) |
 | [0647-palindromic-substrings](https://github.com/ARYANJUMDE/Leet2.o/tree/master/0647-palindromic-substrings) |
