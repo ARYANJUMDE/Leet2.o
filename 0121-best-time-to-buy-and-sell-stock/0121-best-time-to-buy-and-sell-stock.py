@@ -5,10 +5,10 @@ class Solution:
         left=0
         right=0
         while right<len(prices):
-            if prices[left]>prices[right]:
+            curr_diff=prices[right]-prices[left]
+            if curr_diff<0:
                 left=right
             else:
-                curr_diff=prices[right]-prices[left]
                 if curr_diff>max_diff:
                     max_diff=curr_diff
             right=right+1
