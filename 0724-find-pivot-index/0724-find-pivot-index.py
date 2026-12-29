@@ -3,12 +3,12 @@ class Solution:
         t=sum(nums)
         prefix=[0]
         sum1=0
-        for i in range(1,len(nums)+1):
-            sum1=sum1+nums[i-1]
-            prefix.append(sum1)
+        for i in range(len(nums)):
+            sum1=sum1+nums[i]
             z=t-sum1
-            if prefix[i-1]==z:
-                return i-1
+            if prefix[-1]==z:
+                return i
+            prefix.append(sum1)
         return -1
 
         # prefix=[nums[0]]
