@@ -1,26 +1,13 @@
-class Solution(object):
-    def findContentChildren(self, g, s):
+class Solution:
+    def findContentChildren(self, g: list[int], s: list[int]) -> int:
         g.sort()
         s.sort()
         count=0
-        l=0
-        r=0
-        while l<len(s) and r<len(g):
-            if s[l]>=g[r]:
-                count=count+1
-                r=r+1
-            l=l+1
+        left=0
+        for i in range(len(s)):
+            if left<len(g):
+                if s[i]>=g[left]:
+                    count=count+1
+                    left=left+1
         return count
-        # count=0
-        # for i in range(len(g)):
-        #     for j in range(len(s)):
-        #         if g[i]<=s[j]:
-        #             count=count+1
-        #             s.remove(s[j])
-        #             break
-        
-        
-        # return(count)
-        return count
-
         
