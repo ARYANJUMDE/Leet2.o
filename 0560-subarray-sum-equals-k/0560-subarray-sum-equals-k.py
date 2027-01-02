@@ -1,30 +1,39 @@
-class Solution(object):
-    def subarraySum(self, nums, k):
-        # count=0
-        # z=[]
-        # t=[]
-        # for i in range(len(nums)):
-        #     for j in range(i+1,len(nums)+1):
-        #         z.append(nums[i:j])
-        # for i in range(len(z)):
-        #     t.append(sum(z[i]))         
-        # return(t.count(k))
+class Solution:
+    def subarraySum(self, nums: List[int], k: int) -> int:
+        prefix=[0]
+        for i in range(len(nums)):
+            prefix.append(nums[i]+prefix[-1])
+        d={0:1}
         count=0
-        x=[nums[0]]
-        for i in range(1,len(nums)):
-            x.append(x[-1]+nums[i])
-
-# x=[1,3,4,6,7]
-
-# suppose we are at index 3 ie 6 and we want a subarray whose sum is 3
-# now we need to subtract some number from 6 to get 3 ie we need to subtract 3
-# from 6 to get target so have we seen 3 before 6 ie Yes so there exists a subarray
-        hashmap={0:1}
-        for i in range(len(x)):
-            if x[i]-k in hashmap:
-                count=count+hashmap[x[i]-k]
-            if x[i] in hashmap:
-                hashmap[x[i]]=hashmap[x[i]]+1
+        for i in range(1,len(prefix)):
+            target=prefix[i]-k
+            if target in d:
+                count=count+d[target]
+            if prefix[i] not in d:
+                d[prefix[i]]=1
             else:
-                hashmap[x[i]]=1
-        return(count)            
+                d[prefix[i]]=d[prefix[i]]+1
+        return count 
+
+        # prefix=[]
+        # for i in range(len(nums)):
+        #     if len(prefix)==0:
+        #         prefix.append(nums[i])
+        #     else:
+        #         prefix.append(nums[i]+prefix[-1])
+        # # left=0
+        # right=0
+        # curr_sum=0
+        # count=0
+        # while right<len(prefix):
+        #     curr_sum=curr_sum+prefix[right]
+        #     if curr_sum==k:
+        #         count=count+1
+        #     if curr_sum>k:
+        #         while curr_sum>k:
+        #             curr_sum=curr_sum-prefix[left]
+        #             left=left+1
+        #             if curr_sum==k:
+        #                 count=count+1
+        #     right=right+1
+        # return count
